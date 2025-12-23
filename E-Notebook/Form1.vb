@@ -1,6 +1,6 @@
 ﻿Public Class Form1
     ' 定义文件路径，这里建议放在 D 盘根目录方便查看
-    Private filePath As String = "D:\MyNotes.txt"
+    Private filePath As String = AppDomain.CurrentDomain.BaseDirectory & "MyNotes.txt"
 
     ' 对应你图中的 Button1_Click (保存按钮)
     Private Sub TextBox1_TextChanged(sender As Object, e As EventArgs) Handles TextBox1.TextChanged
